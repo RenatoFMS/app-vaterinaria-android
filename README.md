@@ -40,7 +40,8 @@ De acordo com o planejamento do escopo do projeto, o aplicativo cumpre os seguin
     3.  *Ver Consultas Agendadas*
 
 ### 3. Tela de Novo Cadastro (Dono e Pet)
-<img width="313" height="512" alt="image" src="https://github.com/user-attachments/assets/f421ad58-c263-4654-825c-babbfb72d323" />
+<img width="339" height="630" alt="image" src="https://github.com/user-attachments/assets/3036a2c5-2b75-4303-a31c-32d99c4380c8" />
+
 
 * **Arquivo de Código/Layout:** `CadastroPetActivity.kt` / `activity_cadastro.xml`
 * **Descrição:** Formulado para a captação e inserção de dados no banco SQLite. Coleta de forma unificada as informações essenciais para o histórico médico do animal:
